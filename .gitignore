@@ -1,0 +1,11 @@
+﻿## Build outputs
+bin/
+obj/
+[Dd]ebug/
+[Rr]elease/
+*.suo
+*.user
+*.sln.docstates
+.vs/
+.idea/
+.vscode/
